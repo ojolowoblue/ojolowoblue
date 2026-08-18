@@ -1,1 +1,1 @@
-I'm engineering the solutions that make the world a better place to live.
+A Software engineer with over half-a-decade of experience and expertise in React, Tailwind, Node, MySQL, Postgres, and TypeScript, combined with technical proficiency and business acumen to deliver efficient, scalable solutions and proven ability to streamline organizational processes, automate workflows, and collaborate across teams to achieve strategic objectives.
